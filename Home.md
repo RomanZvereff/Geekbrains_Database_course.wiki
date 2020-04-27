@@ -9,3 +9,5 @@ Welcome to the Geekbrains_Database_course wiki!
 [Урок 4 Агрегация данных](https://docs.google.com/document/d/1TjaJPA-LI8HZKlWTGpRBtNlbnnmCoqzMuh8BGY4aiSk/edit#heading=h.30j0zll)
 
 [Урок 5. Методичка](https://docs.google.com/document/d/1Poq5YUiWTSOUFtkC9GXNtwtO9Xwt5q1eH5FiGGcexUM/edit#heading=h.a87pq6wf3svj)
+
+[Урок 6 Транзакции, переменные, представления](https://docs.google.com/document/d/1T1nFhvp15JOsIYck0iYfRz_YRgZVF8O52q5UbTDr3mE/edit#heading=h.30j0zll)
